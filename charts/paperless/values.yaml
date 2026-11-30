@@ -22,7 +22,7 @@ image:
   repository: ghcr.io/sebastka/paperless
   # -- Tag, optionally with its digest (`tag@sha256:…`). Defaults to the chart's appVersion
   # @default -- pinned in values.yaml, updated by Renovate
-  tag: 3.5.1@sha256:24b481d2521b4624572880f02e472e9c02520dda98176b7509f3ea3f059b8e06
+  tag: 3.5.1@sha256:7bc5f51f099647af7bd8b73f2229fbadb70c89a95f770e57ddd108137de809f6
   pullPolicy: IfNotPresent
 
 paperless:
