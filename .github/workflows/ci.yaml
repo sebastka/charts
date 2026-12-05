@@ -19,13 +19,17 @@ concurrency:
 permissions:
   contents: read
 
+# Renovate updates the versions with a `# renovate:` comment. The other two move by hand:
+# KUBECONFORM_SHA256 has to move with KUBECONFORM_VERSION, and no datasource yields it, and
+# KUBERNETES_VERSION follows the cluster the charts are deployed to, which a release elsewhere
+# says nothing about.
 env:
-  HELM_VERSION: v4.3.1
-  HELM_UNITTEST_VERSION: v1.2.1
+  HELM_VERSION: v4.3.2  # renovate: datasource=github-releases depName=helm/helm
+  HELM_UNITTEST_VERSION: v1.3.0  # renovate: datasource=github-releases depName=helm-unittest/helm-unittest
   KUBECONFORM_VERSION: v0.8.0
   KUBECONFORM_SHA256: 9bc2bffbf71f261128533edaf912153948b7ff238f9a531ae6d34466ec287883
-  KUBERNETES_VERSION: 1.34.0
-  HELM_DOCS_IMAGE: docker.io/jnorwood/helm-docs:v1.14.2@sha256:7e562b49ab6b1dbc50c3da8f2dd6ffa8a5c6bba327b1c6335cc15ce29267979c
+  KUBERNETES_VERSION: 1.37.2
+  HELM_DOCS_IMAGE: docker.io/jnorwood/helm-docs:v1.15.1@sha256:7461e4371ac7fe04f1d7057d65f4c3b60c15e3c3485c246a793e82a4ae58d60a  # renovate: datasource=docker
 
 jobs:
   lint:

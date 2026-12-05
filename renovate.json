@@ -33,6 +33,16 @@
       ],
       "datasourceTemplate": "{{datasource}}",
       "depNameTemplate": "{{depName}}"
+    },
+    {
+      "description": "Tool versions in the workflows' env blocks, marked with a `# renovate:` comment: a GitHub release, or an image with its digest",
+      "customType": "regex",
+      "managerFilePatterns": ["/^\\.github/workflows/[^/]+\\.ya?ml$/"],
+      "matchStrings": [
+        "[A-Z_]+:\\s*(?<currentValue>v?\\d[^\\s#]*)\\s+#\\s*renovate:\\s*datasource=(?<datasource>github-releases)\\s+depName=(?<depName>\\S+)",
+        "[A-Z_]+:\\s*(?<depName>[^\\s:@#]+):(?<currentValue>[^\\s:@#]+)@(?<currentDigest>sha256:[0-9a-f]{64})\\s+#\\s*renovate:\\s*datasource=(?<datasource>docker)"
+      ],
+      "datasourceTemplate": "{{datasource}}"
     }
   ],
   "bumpVersions": [
