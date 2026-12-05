@@ -40,6 +40,6 @@ helmCharts:
 | Lint, with each `ci/*-values.yaml` | `ct lint --config ct.yaml --all` |
 | Unit tests ([helm-unittest](https://github.com/helm-unittest/helm-unittest)) | `helm unittest charts/<chart>` |
 | Schemas, CRDs included | `helm template x charts/<chart> -f charts/<chart>/tests/values/full.yaml \| kubeconform -strict -summary -schema-location default -schema-location 'https://raw.githubusercontent.com/datreeio/CRDs-catalog/main/{{.Group}}/{{.ResourceKind}}_{{.ResourceAPIVersion}}.json' -` |
-| Chart READMEs ([helm-docs](https://github.com/norwoodj/helm-docs), from `README.md.gotmpl` and the `# --` comments in `values.yaml`) | `docker run --rm -v "$PWD:/helm-docs" -w /helm-docs jnorwood/helm-docs:v1.14.2 --chart-search-root charts` |
+| Chart READMEs ([helm-docs](https://github.com/norwoodj/helm-docs), from `README.md.gotmpl` and the `# --` comments in `values.yaml`) | `docker run --rm -v "$PWD:/helm-docs" -w /helm-docs jnorwood/helm-docs:v1.15.1 --chart-search-root charts` |
 
 CI runs them all, then installs every changed chart on kind (`ct install`, once per `ci/*-values.yaml`). Every change to a chart must bump its `version`. A version that is not on the registry yet is released on merge to `master`.
