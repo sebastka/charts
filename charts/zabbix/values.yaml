@@ -99,7 +99,7 @@ web:
       repository: ghcr.io/sebastka/zabbix-web-php
       # -- Tag and digest. Same Zabbix version as the server: Renovate updates the three together
       # @default -- pinned in values.yaml, updated by Renovate
-      tag: 8.0.0@sha256:6064bdfbad55267706ad3f5ebfec5411bf654834008afe846f9c94f9a842a82c
+      tag: 8.0.0@sha256:7e9364801530aa78fd8811084e167baf839d5b7d18db14a76c65da08c7bea5d9
       pullPolicy: IfNotPresent
     resources:
       requests: {memory: 128Mi}
