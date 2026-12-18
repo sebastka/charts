@@ -80,7 +80,7 @@ web:
       repository: ghcr.io/sebastka/zabbix-web-nginx
       # -- Tag and digest. Same Zabbix version as the server: Renovate updates the three together
       # @default -- pinned in values.yaml, updated by Renovate
-      tag: 8.0.0@sha256:71a0dbfeddc2364501188558c5c4bdb5e5969ca31ce6cc45a0c04595bd62caad
+      tag: 8.0.0@sha256:acc4b4171079ff82548dc965fb5449e584ea7a9549d4b10b016c132dac60ea91
       pullPolicy: IfNotPresent
     resources:
       requests: {memory: 32Mi}
