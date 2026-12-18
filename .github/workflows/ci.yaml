@@ -29,7 +29,7 @@ env:
   KUBECONFORM_VERSION: v0.8.0
   KUBECONFORM_SHA256: 9bc2bffbf71f261128533edaf912153948b7ff238f9a531ae6d34466ec287883
   KUBERNETES_VERSION: 1.37.2
-  HELM_DOCS_IMAGE: docker.io/jnorwood/helm-docs:v1.16.0@sha256:298b12249619de580f64501e804928411c36df0de43e62f58ffcfa3ef5068229  # renovate: datasource=docker
+  HELM_DOCS_IMAGE: docker.io/jnorwood/helm-docs:v1.16.1@sha256:2a582075b544e7cd3aa4d8aed78d3bd206b2e547ec5cb9c66ffb4cbde75f0525  # renovate: datasource=docker
 
 jobs:
   lint:
