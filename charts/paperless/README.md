@@ -124,9 +124,7 @@ Kubernetes: `>=1.30.0-0`
 | paperless.initContainers.folders | object | `{"resources":{"limits":{"memory":"64Mi"},"requests":{"memory":"64Mi"}}}` | Creates the data, media, consume and export folders |
 | paperless.initContainers.llmindexMigrate | object | `{"resources":{"limits":{"memory":"256Mi"},"requests":{"memory":"128Mi"}}}` | `manage.py document_llmindex migrate`, only when `PAPERLESS_AI_ENABLED` is true |
 | paperless.initContainers.migrate | object | `{"resources":{"limits":{"memory":"384Mi"},"requests":{"memory":"256Mi"}}}` | `manage.py migrate` |
-| paperless.initContainers.reindex.enabled | bool | `true` |  |
-| paperless.initContainers.reindex.resources.limits.memory | string | `"512Mi"` |  |
-| paperless.initContainers.reindex.resources.requests.memory | string | `"256Mi"` |  |
+| paperless.initContainers.reindex | object | `{"enabled":true,"resources":{"limits":{"memory":"512Mi"},"requests":{"memory":"256Mi"}}}` | `manage.py document_index reindex --if-needed` |
 | paperless.initContainers.superuser | object | `{"enabled":true,"resources":{"limits":{"memory":"384Mi"},"requests":{"memory":"128Mi"}}}` | `manage.py manage_superuser`, from `PAPERLESS_ADMIN_USER` and `PAPERLESS_ADMIN_PASSWORD` |
 | paperless.initContainers.systemChecks | object | `{"enabled":true,"resources":{"limits":{"memory":"256Mi"},"requests":{"memory":"256Mi"}}}` | `manage.py check` |
 | paperless.initContainers.tessdata | object | `{"resources":{"limits":{"memory":"64Mi"},"requests":{"memory":"64Mi"}}}` | Copies the image's Tesseract data, and downloads `PAPERLESS_OCR_LANGUAGES`, into `TESSDATA_PREFIX` |
