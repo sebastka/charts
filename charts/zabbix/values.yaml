@@ -35,7 +35,7 @@ server:
     repository: ghcr.io/sebastka/zabbix-server
     # -- Tag, optionally with its digest (`tag@sha256:…`). Defaults to the chart's appVersion
     # @default -- pinned in values.yaml, updated by Renovate
-    tag: 8.0.0@sha256:58d1d6030476f24f6aedd61992c5f50171c5110b98dfbdf4e70ddbbb6f07372e
+    tag: 8.0.1@sha256:f417364276b8b8f9d084b8f49c8573a9c23a4ff4b517d38d2173f3f0e5fd2b7a
     pullPolicy: IfNotPresent
   # -- Extra lines appended to zabbix_server.conf, for anything this chart does not expose
   extraConfig: ''
@@ -80,7 +80,7 @@ web:
       repository: ghcr.io/sebastka/zabbix-web-nginx
       # -- Tag and digest. Same Zabbix version as the server: Renovate updates the three together
       # @default -- pinned in values.yaml, updated by Renovate
-      tag: 8.0.0@sha256:d59c2664efbfb377a10c0143258ecd93ff4549017f21b248128fc9dcd62d4d53
+      tag: 8.0.1@sha256:ee40f9e1f0a708153d32648e630a0d1167b2be4c4bb07d37c43aaa3f3c53e7e3
       pullPolicy: IfNotPresent
     resources:
       requests: {memory: 32Mi}
@@ -99,7 +99,7 @@ web:
       repository: ghcr.io/sebastka/zabbix-web-php
       # -- Tag and digest. Same Zabbix version as the server: Renovate updates the three together
       # @default -- pinned in values.yaml, updated by Renovate
-      tag: 8.0.0@sha256:8c464eebc6c1fb66958e19d82279f02b1b5eb449e5a2190193f883f9dc3047e8
+      tag: 8.0.1@sha256:6bcbc88551c524254e7c2c794ee1e6a1a417ad2192c124ec4d26e4c90dd182ee
       pullPolicy: IfNotPresent
     resources:
       requests: {memory: 128Mi}
